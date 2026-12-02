@@ -107,10 +107,10 @@ Editorial ledger: [TedCraft, a publication of Edulis Secure Systems Hub Limited]
 ### Latest from TedCraft
 
 <!-- BEGIN:feed -->
-- `2026-11-15` — [[Work] Unnest Studio (flatJSON2csv)](https://tedcraft.dev/works/unnest-studio/)
-- `2026-11-06` — [[Work] Cybersecurity Practitioner & Agentic AI Curriculum (43 Standalone Repositories)](https://tedcraft.dev/works/cybersecurity-courses-curriculum/)
-- `2026-11-06` — [[Work] GitLab Resilient Bulk CI/CD Orchestrator](https://tedcraft.dev/works/resilient-orchestrator/)
-- `2026-11-01` — [[Article] Why I Publicly Document My Learning Curves (Not Just Finished Projects)](https://tedcraft.dev/blog/why-document-learning-curves/)
+- `2026-11-25` — [Dissecting a Phantom Logic Board Short: Live iOS Console Forensics Across BFU, Wi-Fi LQM, and USB-C PD](https://tedcraft.dev/blog/ios-thermal-charging-forensics/)
+- `2026-11-15` — [Unnest Studio (flatJSON2csv)](https://tedcraft.dev/works/unnest-studio/)
+- `2026-11-06` — [Cybersecurity Practitioner & Agentic AI Curriculum (43 Standalone Repositories)](https://tedcraft.dev/works/cybersecurity-courses-curriculum/)
+- `2026-11-06` — [GitLab Resilient Bulk CI/CD Orchestrator](https://tedcraft.dev/works/resilient-orchestrator/)
 <!-- END:feed -->
 
 ### Credentials
