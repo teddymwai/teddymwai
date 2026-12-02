@@ -1,4 +1,4 @@
-# Ted Mwai Profile Pull Request & 3-Tier Release Promotion Review Template
+# teddymwai Pull Request & 3-Tier Release Promotion Review Template
 
 Use this template for all Pull Requests and promotion reviews targeting `beta/unstable-nightly` (or `beta-<Feature>`), `staging`, and `main`.
 
@@ -8,9 +8,9 @@ Use this template for all Pull Requests and promotion reviews targeting `beta/un
 
 | Field | Value |
 | :--- | :--- |
-| **Product / Suite Scope** | `Ted Mwai Profile` |
+| **Product / Suite Scope** | `teddymwai` |
 | **Taxonomic Release Identifier** | `<Lagopus[Species][Subspecies]_vMAJOR.MINOR.PATCH[-STAGE.N][+BUILD]>` |
-| **Human-Readable Release Title** | `Ted Mwai Profile Platform <vMAJOR.MINOR.PATCH> - <Lagopus Species Subspecies>` |
+| **Human-Readable Release Title** | `teddymwai Platform <vMAJOR.MINOR.PATCH> - <Lagopus Species Subspecies>` |
 | **Source Branch -> Target Branch** | `<branch>` -> `<beta/unstable-nightly / staging / main>` |
 | **Reviewed Commit SHA & Subject** | `<short-sha>` - `<exact commit subject>` |
 | **Promotion Requested** | `<Nightly Verification / Staging Candidate / Fast-Forward Promotion to main>` |
@@ -80,7 +80,7 @@ Verify all items before committing or merging:
 
 - [ ] `git merge-base --is-ancestor origin/main origin/staging` verified clean fast-forward ancestry.
 - [ ] Fast-forward merge completed (`git switch main && git pull --ff-only origin main && git merge --ff-only origin/staging`).
-- [ ] Annotated taxonomic release tag applied (`git tag -a "<LagopusIdentifier>" -m "Ted Mwai Profile Platform <vX.Y.Z> - <Lagopus Lineage>"`).
+- [ ] Annotated taxonomic release tag applied (`git tag -a "<LagopusIdentifier>" -m "teddymwai Platform <vX.Y.Z> - <Lagopus Lineage>"`).
 - [ ] Pushed to `main` with tags (`git push origin main --follow-tags`) and verified `origin/main` SHA matches `origin/staging`.
 - [ ] `docs/RELEASE_REGISTER.md` updated and verbose GitHub Release published (`gh release create "<LagopusIdentifier>" --notes-file ...`).
 

@@ -11,7 +11,7 @@ Mapping taxonomic ranks to release lineage rather than build maturity ensures th
 - **Machine & Git Tag Format**:
   `Lagopus[Species][Subspecies]_vMAJOR.MINOR.PATCH[-STAGE.N][+BUILD]`
 - **Human-Readable Release Title**:
-  `Ted Mwai Profile Platform vMAJOR.MINOR.PATCH[-STAGE.N] - Lagopus [Species] [Subspecies]`
+  `teddymwai Platform vMAJOR.MINOR.PATCH[-STAGE.N] - Lagopus [Species] [Subspecies]`
 - **Platform-Specific Binary / Artifact Suffix**:
   `Lagopus[Species][Subspecies]_vMAJOR.MINOR.PATCH-<os>-<arch>`  
   *(e.g., `LagopusMutaHelvetica_v2.4.1-linux-amd64`)*
@@ -67,11 +67,11 @@ Rather than maintaining a static manual table for future versions, the agent and
 
 | Release Scenario | Target Branch | Target Deployment | Full Tag Identifier | Human-Readable Release Title |
 | :--- | :--- | :--- | :--- | :--- |
-| Major `.0` beta with CI metadata | `staging` | Staging / Foundry | `LagopusLeucura_v3.0.0-beta.2+build.1847` | `Ted Mwai Profile Platform v3.0.0-beta.2+build.1847 - Lagopus Leucura` |
-| Major `.0` release candidate | `staging` | Staging / Foundry | `LagopusLeucura_v3.0.0-rc.1` | `Ted Mwai Profile Platform v3.0.0-rc.1 - Lagopus Leucura` |
-| Major `.0` GA promotion | `main` | Production | `LagopusLeucura_v3.0.0` | `Ted Mwai Profile Platform v3.0.0 - Lagopus Leucura` |
-| Minor `.4` stable feature release | `main` | Production | `LagopusMutaHelvetica_v2.4.0` | `Ted Mwai Profile Platform v2.4.0 - Lagopus Muta Helvetica` |
-| Minor `.4` security/bug-fix patch | `main` | Production | `LagopusMutaHelvetica_v2.4.1` | `Ted Mwai Profile Platform v2.4.1 - Lagopus Muta Helvetica` |
+| Major `.0` beta with CI metadata | `staging` | Staging / Foundry | `LagopusLeucura_v3.0.0-beta.2+build.1847` | `teddymwai Platform v3.0.0-beta.2+build.1847 - Lagopus Leucura` |
+| Major `.0` release candidate | `staging` | Staging / Foundry | `LagopusLeucura_v3.0.0-rc.1` | `teddymwai Platform v3.0.0-rc.1 - Lagopus Leucura` |
+| Major `.0` GA promotion | `main` | Production | `LagopusLeucura_v3.0.0` | `teddymwai Platform v3.0.0 - Lagopus Leucura` |
+| Minor `.4` stable feature release | `main` | Production | `LagopusMutaHelvetica_v2.4.0` | `teddymwai Platform v2.4.0 - Lagopus Muta Helvetica` |
+| Minor `.4` security/bug-fix patch | `main` | Production | `LagopusMutaHelvetica_v2.4.1` | `teddymwai Platform v2.4.1 - Lagopus Muta Helvetica` |
 
 ---
 
