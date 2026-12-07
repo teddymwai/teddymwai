@@ -107,7 +107,7 @@ Editorial ledger: [TedCraft, a publication of Edulis Secure Systems Hub Limited]
 ### Latest from TedCraft
 
 <!-- BEGIN:feed -->
-- `2026-11-25` — [Dissecting a Phantom Logic Board Short: Live iOS Console Forensics Across BFU, Wi-Fi LQM, and USB-C PD](https://tedcraft.dev/blog/ios-thermal-charging-forensics/)
+- `2026-12-02` — [MarkDownStudio (In-Browser Markdown Studio)](https://tedcraft.dev/works/markdown-viewer/)
 - `2026-11-15` — [Unnest Studio (flatJSON2csv)](https://tedcraft.dev/works/unnest-studio/)
 - `2026-11-06` — [Cybersecurity Practitioner & Agentic AI Curriculum (43 Standalone Repositories)](https://tedcraft.dev/works/cybersecurity-courses-curriculum/)
 - `2026-11-06` — [GitLab Resilient Bulk CI/CD Orchestrator](https://tedcraft.dev/works/resilient-orchestrator/)
