@@ -17,7 +17,7 @@
     "name": "Edulis Secure Systems Hub Limited",
     "short": "Edulis SSH",
     "mission": "A high-assurance systems verification, access governance and security engineering studio, operating from Kenya for global infrastructure.",
-    "origin": "Named for *mahiinga* (*Canna edulis*), the highland plant of Kandara in Murang'a. Its signet is a shoot caught breaking ground from the rhizome: growth made visible, security expressed through composure rather than padlocks. **SSH** nods to Secure Shell: disciplined, encrypted, wire-level engineering.",
+    "origin": "Its signet expresses security through composure and structural precision rather than padlocks. **SSH** nods to Secure Shell: disciplined, encrypted, wire-level engineering.",
     "pillars": [
       ["Systems verification", "Contract-first test harnesses, wire-level evidence, zero-regression release gates."],
       ["Access governance", "Least-privilege RBAC, automated access reviews, revocation-latency analysis."],

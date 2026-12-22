@@ -15,7 +15,7 @@ Security assurance engineer, AI risk strategist and principal of **Edulis Secure
 <!-- BEGIN:edulis -->
 > **A high-assurance systems verification, access governance and security engineering studio, operating from Kenya for global infrastructure.**
 
-Named for *mahiinga* (*Canna edulis*), the highland plant of Kandara in Murang'a. Its signet is a shoot caught breaking ground from the rhizome: growth made visible, security expressed through composure rather than padlocks. **SSH** nods to Secure Shell: disciplined, encrypted, wire-level engineering.
+Its signet expresses security through composure and structural precision rather than padlocks. **SSH** nods to Secure Shell: disciplined, encrypted, wire-level engineering.
 
 | Practice | Focus |
 | :--- | :--- |
